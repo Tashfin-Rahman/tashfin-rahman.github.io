@@ -10,10 +10,7 @@ Drop files here and point `content.js` at them.
 | `work/*.jpg` | `image:` on a work entry | Roughly 4:3 or square. |
 
 **Only put something in `work/` that a published page points at.** This folder
-is served to anyone, and `robots.txt` welcomes image crawlers. Eleven images
-that nothing referenced were moved to `drafts/images/` on 2026-10-27, one of
-which should never have been publishable at all. The reasoning is in
-`drafts/images/README.md`.
+is served to anyone, and `robots.txt` welcomes image crawlers.
 
 ## How the hero photo is used
 

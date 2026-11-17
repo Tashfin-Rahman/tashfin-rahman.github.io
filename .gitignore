@@ -4,3 +4,9 @@ desktop.ini
 
 # Local preview-server config, not part of the site.
 .claude/
+
+# Kept on this machine or in a private repository. This one is public.
+_private/
+notes/
+drafts/
+/CLAUDE.md

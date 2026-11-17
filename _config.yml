@@ -1,19 +1,10 @@
-# Keeps the project's own notes out of the published site.
+# Files the site should not serve.
 #
-# This matters. Until 2026-10-27 these files happened to 404 on their own, so
-# the exclude list looked unnecessary and was removed. When GitHub Pages was
-# recreated for the repository later the same day, the new build served every
-# one of them: TODO.md, LINKEDIN.md and the context file were all readable by
-# anyone who guessed the filename. They hold notes about Tashfin, not content
-# for visitors.
-#
-# Add anything of the same kind here, or put it in notes/.
+# This controls only what the site publishes. The repository is public, so
+# anything committed here can be read on GitHub whether it is listed or not.
 exclude:
-  - CLAUDE.md
-  - TASHFIN-PORTFOLIO-CONTEXT.md
-  - TODO.md
-  - DEPLOY.md
-  - LINKEDIN.md
   - README.md
+  - CLAUDE.md
   - notes
   - drafts
+  - _private
